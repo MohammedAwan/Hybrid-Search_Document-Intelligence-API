@@ -1,6 +1,4 @@
 .env
-data\faiss_index\*
+data/faiss_index
 venv
 .vscode
-data\faiss_index\index.faiss
-data\faiss_index\index.pkl
