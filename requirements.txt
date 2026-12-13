@@ -1,0 +1,19 @@
+langchain
+langchain-core
+langchain-community
+
+#LLM
+langchain-groq
+langchain-text-splitters
+
+#Vector store
+faiss-cpu
+
+#jupyter
+jupyter
+ipykernel
+
+#webpage
+streamlit
+
+python-dotenv
