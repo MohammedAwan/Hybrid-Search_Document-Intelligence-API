@@ -1,0 +1,117 @@
+================================================================================
+AL-MANARA TECHNOLOGIES LLC (DUBAI, UAE) - HUMAN RESOURCES POLICY MANUAL
+Document ID: HR-POL-UAE-2026 | Effective Date: January 1, 2026 | Version: 4.0
+Applicable Jurisdiction: United Arab Emirates (Federal Decree-Law No. 33 of 2021)
+
+SECTION 1: EMPLOYMENT CONTRACTS, PROBATION & WORKING HOURS
+1.1 Employment Contract Structure
+All employees are hired under Fixed-Term Employment Contracts registered with the Ministry of Human Resources and Emiratisation (MOHRE). Contracts may be renewed for similar or shorter durations upon mutual agreement.
+1.2 Probation Period Rules
+New employees are subject to a mandatory probation period of six (6) months from the date of joining.
+• Termination by Employer: The company may terminate the employment contract during probation by providing at least fourteen (14) calendar days' prior written notice.
+• Resignation to Join Another UAE Employer: If an employee wishes to resign during probation to join another employer in the UAE, they must provide at least thirty (30) calendar days' written notice. The new employer is legally obligated to compensate Al-Manara Technologies for recruitment and visa onboarding costs unless otherwise agreed.
+• Resignation to Leave the UAE: If an employee resigns during probation to depart the UAE permanently, they must provide fourteen (14) calendar days' written notice. Should the employee return to the UAE to work for another employer within three (3) months of departure, the new employer must compensate Al-Manara Technologies for the original recruitment costs.
+1.3 Standard Working Hours & Ramadan Adjustments
+• Standard Hours: The maximum normal working hours are eight (8) hours per day or forty-eight (48) hours per week. Standard office hours are Monday to Friday, 9:00 AM to 6:00 PM, inclusive of a one (1) hour unpaid rest and meal break. Employees shall not work more than five (5) consecutive hours without a break.
+• Ramadan Working Hours: During the Holy Month of Ramadan, regular working hours are reduced by two (2) hours per day for all employees, regardless of religious belief, without any reduction in salary.
+• Commute Time: Time spent commuting between an employee's residence and the workplace is excluded from working hours.
+1.4 Hybrid & Remote Work Guidelines
+Corporate employees who have completed their probation period may work remotely up to two (2) days per week (Tuesday and Thursday) with prior line-manager approval. Working remotely from outside the UAE is strictly prohibited without prior written clearance from HR and Legal due to corporate tax and visa compliance regulations.
+
+SECTION 2: PAYROLL STRUCTURE, OVERTIME & END OF SERVICE GRATUITY FORMULAE
+2.1 Compensation Breakdown
+Monthly Gross Salary is structured into three standard components:
+• Basic Salary: 60% of Gross Monthly Salary
+• Housing Allowance: 25% of Gross Monthly Salary
+• Transport & General Allowance: 15% of Gross Monthly Salary
+Salaries are disbursed in UAE Dirhams (AED) on the 28th of each calendar month via the Wages Protection System (WPS).
+2.2 Overtime Calculation Formulae
+Overtime requires pre-approval from a Department Head and cannot exceed two (2) hours per day. Overtime is calculated strictly on the employee's Basic Salary, not Gross Salary.
+• Hourly Basic Rate Formula:
+Hourly Basic Rate = (Monthly Basic Salary * 12) / (365 * 8)  [Standard Company Practice: Monthly Basic Salary / 30 / 8]
+Note for Payroll Processing: Al-Manara Technologies applies the standard 30-day month divisor: Hourly Basic Rate = Monthly Basic Salary / 240.
+• Regular Overtime (Daytime, between 4:00 AM and 10:00 PM):
+Overtime Pay = Overtime Hours * Hourly Basic Rate * 1.25
+• Night Overtime (between 10:00 PM and 4:00 AM):
+Overtime Pay = Overtime Hours * Hourly Basic Rate * 1.50
+• Rest Day / Official Public Holiday Work:
+If an employee is required to work on their designated weekly rest day or a declared UAE Public Holiday and is not granted a substitute rest day, they receive:
+Holiday Pay = Hours Worked * Hourly Basic Rate * 1.50 (in addition to their regular daily wage).
+2.3 Unpaid Leave Deduction Formula
+When an employee takes approved unpaid leave, the deduction is calculated against their Total Gross Monthly Salary using a 30-day calendar month basis:
+• Daily Deduction Formula:
+Unpaid Leave Deduction = (Monthly Gross Salary / 30) * Number of Unpaid Calendar Days
+2.4 End of Service Gratuity (EOSG) Calculation Formula
+Full-time expatriate employees who complete at least one (1) full year of continuous service are entitled to End of Service Gratuity upon contract termination, calculated strictly on the last drawn Basic Salary. Unpaid leave days are excluded from the total service duration.
+• Tier 1 (1 to 5 Years of Service):
+21 calendar days of Basic Salary for each year of service.
+Formula: Gratuity = (Monthly Basic Salary / 30) * 21 * Years of Service
+• Tier 2 (More than 5 Years of Service):
+30 calendar days of Basic Salary for each additional year beyond the first 5 years.
+Formula: Gratuity = [(Monthly Basic Salary / 30) * 21 * 5] + [(Monthly Basic Salary / 30) * 30 * (Years of Service - 5)]
+• Pro-Rata Calculation for Partial Years:
+Partial years after completing the first full year are calculated pro-rata based on the exact number of days served divided by 365.
+• Statutory Cap:
+Total End of Service Gratuity shall not exceed the equivalent of two (2) years' total Gross Salary.
+
+SECTION 3: STATUTORY & COMPANY LEAVE POLICIES
+3.1 Annual Leave
+• Employees who have completed one (1) year of continuous service are entitled to thirty (30) calendar days of paid annual leave per year.
+• Employees who have completed six (6) months but less than one (1) year of service accrue two (2) calendar days of paid leave per month.
+• Leave Encashment & Carryover: Employees may carry forward a maximum of ten (10) unused annual leave days into the next calendar year. Any carried-forward days must be utilized before June 30 or they will be forfeited. Unused leave upon termination is encashed based on the Basic Salary:
+Leave Encashment Formula = (Monthly Basic Salary / 30) * Unused Leave Days.
+3.2 Sick Leave
+Employees who have completed their probation period are entitled to up to ninety (90) calendar days of sick leave per year, structured as follows:
+• First 15 days: Full pay (100% of Gross Salary)
+• Next 30 days: Half pay (50% of Gross Salary)
+• Remaining 45 days: Unpaid (0% pay)
+Conditions: Sick leave is not payable during the probation period. Any sick leave exceeding two (2) consecutive days requires an official medical certificate attested by the Dubai Health Authority (DHA) or Ministry of Health and Prevention (MOHAP).
+3.3 Maternity Leave (Female Employees)
+Female employees are entitled to sixty (60) calendar days of maternity leave:
+• First 45 days: Full pay (100% of Gross Salary)
+• Next 15 days: Half pay (50% of Gross Salary)
+• Additional Unpaid Maternity Leave: Up to forty-five (45) continuous or intermittent unpaid days if the employee suffers from a pregnancy-related illness supported by a DHA-certified medical report.
+• Nursing Breaks: Upon returning to work, female employees are entitled to two (2) paid rest periods per day, not exceeding one (1) hour total, for six (6) months following the date of delivery.
+3.4 Parental Leave
+Both male and female employees are entitled to five (5) working days of paid parental leave to be utilized within six (6) months of the child's birth.
+3.5 Bereavement (Compassionate) Leave
+• Death of a spouse: Five (5) paid working days.
+• Death of a parent, child, sibling, grandchild, or grandparent: Three (3) paid working days.
+3.6 Study Leave
+Employees with at least two (2) years of continuous service who are enrolled in an accredited UAE educational institution are entitled to ten (10) working days of paid study leave per year to sit for examinations.
+
+SECTION 4: TRAVEL, EXPENSE REIMBURSEMENT & BENEFITS
+4.1 Annual Air Ticket Allowance
+After completing twelve (12) months of continuous service, expatriate employees receive an annual economy-class return air ticket allowance to their home country airport listed in their employment contract. Cash encashment in lieu of travel is permitted at 80% of the benchmark fare quoted by the company travel desk.
+4.2 Business Travel & Per Diem Rates
+Employees traveling internationally on approved company business receive a daily Per Diem to cover meals and local ground transportation:
+• GCC Countries (Saudi Arabia, Qatar, Oman, Kuwait, Bahrain): AED 350 / day
+• Europe, North America, UK, and East Asia: AED 650 / day
+• All Other International Destinations: AED 450 / day
+Hotel accommodation is booked directly by the Corporate Travel Desk (4-star business standard, capped at AED 850/night). Receipts are not required for Per Diem allowances, but itemized VAT invoices (showing the company TRN) are mandatory for any client entertainment expenses.
+4.3 Medical Insurance & Visa Sponsorship
+Al-Manara Technologies provides mandatory DHA-compliant medical insurance for all employees. Employees in Grade 4 and above (Senior Engineers, Managers, and Directors) receive family medical insurance and residence visa sponsorship coverage for a spouse and up to three (3) dependent children under the age of 18.
+
+SECTION 5: DISCIPLINARY ACTION, TERMINATION & DATA COMPLIANCE
+5.1 Progressive Disciplinary Matrix
+For minor policy infractions (e.g., habitual tardiness exceeding 15 minutes more than 3 times a month, unauthorized remote work), the following sequence applies:
+• Step 1: Verbal Warning (documented in HR file, valid for 6 months)
+• Step 2: First Written Warning (valid for 6 months)
+• Step 3: Final Written Warning (valid for 12 months; makes employee ineligible for annual performance bonus)
+• Step 4: Termination with Notice
+5.2 Summary Dismissal Without Notice (Article 44 of UAE Labour Law)
+The company may terminate an employee immediately without notice and without disciplinary progression if the employee:
+• Adopts a false identity or submits forged academic/experience certificates.
+• Commits an error resulting in substantial material loss to the company, provided MOHRE is notified within seven (7) working days of discovering the incident.
+• Discloses company trade secrets, client lists, or proprietary source code causing financial or reputational harm.
+• Is absent without valid justification for more than twenty (20) non-consecutive days or more than seven (7) consecutive days in a single year.
+• Assaults the employer, manager, or a colleague at the workplace.
+5.3 Notice Period & Garden Leave
+Post-probation, either party may terminate the contract by serving a written notice period of thirty (30) calendar days (or sixty (60) calendar days for Grade 5+ leadership roles). During the notice period, the employee is entitled to one (1) unpaid day off per week to search for alternative employment, provided they notify their manager at least three (3) days in advance. The company reserves the right to place any resigning employee on paid Garden Leave, revoking system access while maintaining full salary and benefits until the final working day.
+5.4 Information Security & Generative AI Usage Policy
+• Employees are strictly prohibited from uploading source code, customer Personal Identifiable Information (PII), financial records, or unreleased product specs into public LLM/AI interfaces.
+• Only enterprise-sanctioned AI environments with zero data retention (ZDR) agreements may be used for code generation or document summarization.
+• Upon termination or resignation, all company-issued laptops, access badges, and cryptographic tokens must be returned to IT Operations at least 48 hours prior to visa cancellation.
+
+================================================================================
+END OF POLICY MANUAL - HR-POL-UAE-2026
