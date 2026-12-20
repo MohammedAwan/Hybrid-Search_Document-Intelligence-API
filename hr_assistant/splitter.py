@@ -3,12 +3,17 @@
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from hr_assistant import config
 from hr_assistant.document_loader import load_document
+from hr_assistant.logger import get_logger
+
+logger = get_logger(__name__)
 
 def split_documents(documents):
     """ Splits the documents into small chunks"""
+    logger.info("Splitting the documents into chunks" )
     splitter = RecursiveCharacterTextSplitter(
         chunk_size = config.CHUNK_SIZE,
         chunk_overlap = config.CHUNK_OVERLAP
     )
     chunks = splitter.split_documents(documents)
+    logger.info("Split the documents into %d chunks", len(chunks) )
     return chunks

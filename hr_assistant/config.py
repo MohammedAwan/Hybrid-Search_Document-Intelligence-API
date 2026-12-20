@@ -9,6 +9,12 @@ load_dotenv()
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 JINA_API_KEY = os.getenv("JINA_API_KEY")
 
+LANGSMITH_TRACING = os.getenv("LANGSMITH_TRACING")
+LANGSMITH_ENDPOINT=os.getenv("LANGSMITH_ENDPOINT")
+LANGSMITH_API_KEY=os.getenv("LANGSMITH_API_KEY")
+LANGSMITH_AGENT_ID=os.getenv("LANGSMITH_AGENT_ID")
+LANGSMITH_AGENT_ENVIRONMENT=os.getenv("LANGSMITH_AGENT_ENVIRONMENT")
+
 # File path
 DATA_FILE_PATH = os.path.join('data','UAE_hr_policy.txt') # data\hr_policy.txt for testing
 VECTOR_STORE_PATH = os.path.join('data','faiss_index')

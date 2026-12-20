@@ -1,0 +1,163 @@
+2026-12-20 18:30:25,016 | INFO | hr_assistant.pipeline | Building HR assistant...
+2026-12-20 18:30:25,017 | INFO | hr_assistant.pipeline | No vector store on disk, building one from scratch
+2026-12-20 18:30:25,094 | INFO | hr_assistant.document_loader | Loaded 1 Documents 
+2026-12-20 18:30:25,094 | INFO | hr_assistant.splitter | Splitting the documents into chunks
+2026-12-20 18:30:25,108 | INFO | hr_assistant.splitter | Split the documents into 34 chunks
+2026-12-20 18:30:25,108 | INFO | hr_assistant.vector_store | Embedding 34 chunk(s) and building FAISS index...
+2026-12-20 18:30:25,108 | INFO | hr_assistant.embeddings | Loading the embeddings model  jina-embeddings-v2-base-en
+2026-12-20 18:30:31,024 | INFO | faiss.loader | Loading faiss with AVX2 support.
+2026-12-20 18:30:31,068 | INFO | faiss.loader | Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-12-20 18:30:31,070 | INFO | faiss.loader | Loading faiss.
+2026-12-20 18:30:31,155 | INFO | faiss.loader | Successfully loaded faiss.
+2026-12-20 18:30:31,225 | INFO | hr_assistant.vector_store | FAISS index built in memory
+2026-12-20 18:30:31,284 | INFO | hr_assistant.vector_store | Saved FAISS index to 'data\faiss_index'
+2026-12-20 18:30:31,284 | INFO | hr_assistant.vector_store | Creating retriever with top_k=3
+2026-12-20 18:30:31,284 | INFO | hr_assistant.llm | Loading the LLM 'openai/gpt-oss-20b'
+2026-12-20 18:30:32,487 | INFO | hr_assistant.agent | Creating HR agent using 1 tools
+2026-12-20 18:30:32,487 | INFO | hr_assistant.agent | HR agent Created
+2026-12-20 18:30:32,487 | INFO | hr_assistant.pipeline | HR assistant is ready to take questions
+2026-12-20 18:30:55,335 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-20 18:30:55,338 | INFO | hr_assistant.pipeline | User question: how many leaves do iget in the month of ramadhan
+2026-12-20 18:30:55,901 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 18:30:55,924 | INFO | hr_assistant.tools | search_hr_policy invoked with the query: how many leaves do iget in the month of ramadhan
+2026-12-20 18:30:56,390 | INFO | hr_assistant.tools | search_hr_policy retrieved 3 matching chunks
+2026-12-20 18:30:56,827 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 18:30:56,836 | INFO | hr_assistant.pipeline | Final answer: I Dont Know.
+2026-12-20 18:31:03,912 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-20 18:31:03,916 | INFO | hr_assistant.pipeline | User question: check again
+2026-12-20 18:31:04,826 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 18:31:04,837 | INFO | hr_assistant.pipeline | Final answer: I’m happy to help, but could you let me know what specific information you’d like me to look up again? For example, are you interested in leave policies, notice periods, or something else?
+2026-12-20 18:31:14,103 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-20 18:31:14,105 | INFO | hr_assistant.pipeline | User question: leave policies
+2026-12-20 18:31:14,669 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 18:31:14,680 | INFO | hr_assistant.tools | search_hr_policy invoked with the query: leave policies
+2026-12-20 18:31:18,382 | INFO | hr_assistant.tools | search_hr_policy retrieved 3 matching chunks
+2026-12-20 18:31:19,355 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 18:31:19,365 | INFO | hr_assistant.pipeline | Final answer: **Leave Policies (as per the company HR policy document)**  
+
+| Type of Leave | Eligibility & Entitlement | Key Details |
+|---------------|---------------------------|-------------|
+| **Annual Leave** | • 30 calendar days per year after 1 year of continuous service.<br>• 2 calendar days per month for employees with 6 months to < 1 year of service. | • Up to 10 unused days may be carried forward to the next calendar year; must be used before June 30 or forfeited.<br>• Unused leave at termination is encashed: <br>**Encashment = (Monthly Basic Salary ÷ 30) × Unused Leave Days** |
+| **Sick Leave** | • First 15 days: 50 % of gross salary (half‑pay). | • Additional unpaid maternity leave: up to 45 continuous or intermittent days if supported by a DHA‑certified medical report. |
+| **Nursing Breaks** | • Female employees returning from delivery. | • Two paid rest periods per day, not exceeding 1 hour total, for 6 months after delivery. |
+| **Parental Leave** | • (Details not fully provided in the excerpt; refer to the full policy for specific entitlements.) |  |
+
+*If you need more specific information (e.g., how to apply, documentation required, or other leave types), please let me know!*
+2026-12-20 18:33:55,807 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-20 18:33:55,810 | INFO | hr_assistant.pipeline | User question: How many days of notice period to serve 
+2026-12-20 18:33:56,457 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 18:33:56,466 | INFO | hr_assistant.tools | search_hr_policy invoked with the query: How many days of notice period to serve
+2026-12-20 18:34:00,334 | INFO | hr_assistant.tools | search_hr_policy retrieved 3 matching chunks
+2026-12-20 18:34:00,977 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 18:34:00,980 | INFO | hr_assistant.pipeline | Final answer: The standard notice period is **30 calendar days**.  
+For employees in Grade 5 or higher (leadership roles), the notice period is **60 calendar days**.  
+
+(If the employee is still in the probationary period, the employer may terminate with at least 14 calendar days’ notice.)
+2026-12-21 00:08:16,057 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-21 00:08:16,059 | INFO | hr_assistant.pipeline | User question: hi
+2026-12-21 00:08:16,611 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:08:16,700 | INFO | hr_assistant.pipeline | Final answer: Hello! How can I help you today?
+2026-12-21 00:08:39,433 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-21 00:08:39,436 | INFO | hr_assistant.pipeline | User question: can you help me with hr questions at almanara technologies
+2026-12-21 00:08:40,233 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:08:40,235 | INFO | hr_assistant.pipeline | Final answer: Sure! What specific HR question do you have about Almanara Technologies?
+2026-12-21 00:08:58,218 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-21 00:08:58,222 | INFO | hr_assistant.pipeline | User question: how much is the basic salary
+2026-12-21 00:08:58,777 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:08:58,783 | INFO | hr_assistant.tools | search_hr_policy invoked with the query: how much is the basic salary
+2026-12-21 00:09:04,396 | INFO | hr_assistant.tools | search_hr_policy retrieved 3 matching chunks
+2026-12-21 00:09:04,975 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:09:04,979 | INFO | hr_assistant.pipeline | Final answer: The policy states that **Basic Salary is 60 % of the Gross Monthly Salary**. If you need a specific amount, you’ll need to know the employee’s gross monthly salary first.
+2026-12-21 00:09:23,808 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-21 00:09:23,811 | INFO | hr_assistant.pipeline | User question: what about graduity
+2026-12-21 00:09:24,282 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:09:24,292 | INFO | hr_assistant.tools | search_hr_policy invoked with the query: what about graduity
+2026-12-21 00:09:24,802 | INFO | hr_assistant.tools | search_hr_policy retrieved 3 matching chunks
+2026-12-21 00:09:25,822 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:09:25,851 | INFO | hr_assistant.pipeline | Final answer: **End‑of‑Service Gratuity (EOSG) – Policy Summary**
+
+| Item | Details |
+|------|---------|
+| **Eligibility** | Full‑time expatriate employees who have completed at least **one (1) full year** of continuous service. |
+| **Calculation Basis** | Gratuity is calculated **strictly on the last drawn Basic Salary**. Unpaid leave days are **excluded** from the total service duration. |
+| **Pro‑Rata for Partial Years** | After the first full year, any partial years are calculated **pro‑rata** based on the exact number of days served divided by 365. |
+| **Statutory Cap** | Total End‑of‑Service Gratuity shall **not exceed** the equivalent of **two (2) years’ total Gross Salary**. |
+| **Gratuity Tiers** | 1. **Tier 1 (1 to 5 Years of Service)** – 21 calendar days of Basic Salary per year. <br>   Formula: <br>   \[
+   \text{Gratuity} = \left(\frac{\text{Monthly Basic Salary}}{30}\right) \times 21 \times \text{Years of Service}
+   \] <br> 2. **Tier 2 (More than 5 Years of Service)** – 30 calendar days of Basic Salary for each additional year beyond the first 5 years. <br>   Formula: <br>   \[
+   \text{Gratuity} = \left(\frac{\text{Monthly Basic Salary}}{30}\right) \times 21 \times 5 \;+\; \left(\frac{\text{Monthly Basic Salary}}{30}\right) \times 30 \times (\text{Years of Service} - 5)
+   \] |
+
+**Key Points to Remember**
+
+- Gratuity is paid only after the employee has completed at least one full year of service.
+- The calculation uses the **last drawn Basic Salary**; any unpaid leave days are not counted toward service duration.
+- The total gratuity is capped at two years’ worth of gross salary.
+- For employees with more than five years of service, the first five years are calculated at 21 days per year, and any additional years at 30 days per year.
+
+If you need a specific calculation for an employee or have further questions, let me know!
+2026-12-21 00:11:35,596 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-21 00:11:35,599 | INFO | hr_assistant.pipeline | User question: I am working for 4 years and 10 months. i have a basic salery of 15000. how much would be my graduity
+2026-12-21 00:11:36,282 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:11:36,296 | INFO | hr_assistant.tools | search_hr_policy invoked with the query: I am working for 4 years and 10 months. i have a basic salary of 15000. how much would be my gratuity
+2026-12-21 00:11:36,810 | INFO | hr_assistant.tools | search_hr_policy retrieved 3 matching chunks
+2026-12-21 00:11:37,925 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:11:37,931 | INFO | hr_assistant.pipeline | Final answer: **Estimated Gratuity**
+
+| Item | Calculation | Result |
+|------|-------------|--------|
+| **Monthly Basic Salary** | 15,000 | 15,000 |
+| **Daily Basic Salary** | 15,000 ÷ 30 | 500 |
+| **Gratuity per Year (Tier 1)** | 500 × 21 | 10,500 |
+| **Years of Service** | 4 years + 10 months ≈ 4.83 years | 4.83 |
+| **Total Gratuity** | 10,500 × 4.83 | **≈ 50,750** |
+
+**Explanation**
+
+- **Tier 1** applies because your service is less than 5 years.  
+- Gratuity is calculated as **21 calendar days of basic salary per year**.  
+- For partial years, the policy allows a pro‑rata calculation based on the exact number of days served.  
+- Using the formula:  
+
+  \[
+  \text{Gratuity} = \left(\frac{\text{Basic Salary}}{30}\right) \times 21 \times \text{Years of Service}
+  \]
+
+  Substituting your figures gives approximately **₹50,750**.
+
+> **Note:** This is an estimate based on the policy excerpt provided. For an exact figure, please confirm with the HR payroll team or refer to the full HR policy document.
+2026-12-21 00:13:04,598 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-21 00:13:04,600 | INFO | hr_assistant.pipeline | User question: who should I contact for for getting a precise calculation
+2026-12-21 00:13:05,177 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:13:05,182 | INFO | hr_assistant.tools | search_hr_policy invoked with the query: contact for precise calculation
+2026-12-21 00:13:05,679 | INFO | hr_assistant.tools | search_hr_policy retrieved 3 matching chunks
+2026-12-21 00:13:06,144 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:13:06,152 | INFO | hr_assistant.pipeline | Final answer: I Dont Know
+2026-12-21 00:13:14,876 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-21 00:13:14,878 | INFO | hr_assistant.pipeline | User question: name someone
+2026-12-21 00:13:15,456 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:13:15,458 | INFO | hr_assistant.pipeline | Final answer: I Dont Know.
+2026-12-21 00:13:29,110 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-21 00:13:29,114 | INFO | hr_assistant.pipeline | User question: anyone from the organization
+2026-12-21 00:13:29,789 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:13:29,791 | INFO | hr_assistant.pipeline | Final answer: Could you please clarify what you mean by “anyone from the organization”?
+2026-12-21 00:13:44,283 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-21 00:13:44,286 | INFO | hr_assistant.pipeline | User question: name of the organization?
+2026-12-21 00:13:44,981 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:13:44,983 | INFO | hr_assistant.pipeline | Final answer: I Dont Know
+2026-12-21 00:13:55,412 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-21 00:13:55,415 | INFO | hr_assistant.pipeline | User question: then what is almanara?
+2026-12-21 00:13:56,007 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:13:56,015 | INFO | hr_assistant.pipeline | Final answer: Almanara is a technology company that offers a cloud‑based platform for workforce management, talent acquisition, and employee engagement. Their software helps organizations streamline hiring, onboarding, performance management, and employee development, often integrating with HRIS and ATS systems to provide a unified view of the workforce.
+2026-12-21 00:14:14,650 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-21 00:14:14,652 | INFO | hr_assistant.pipeline | User question: thanks
+2026-12-21 00:14:15,183 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:14:15,199 | INFO | hr_assistant.pipeline | Final answer: You're welcome! If you have any other questions—HR related or otherwise—just let me know.
+2026-12-21 00:14:35,458 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-21 00:14:35,460 | INFO | hr_assistant.pipeline | User question: what do you mean by otherwise?
+2026-12-21 00:14:36,475 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 00:14:36,482 | INFO | hr_assistant.pipeline | Final answer: “Otherwise” is a word that means “in other circumstances” or “if not.”  
+For example, in the sentence “You must submit the form by Friday, otherwise you’ll be late,” “otherwise” indicates that if you don’t submit the form by Friday, the consequence (being late) will happen.  
+
+If you had a different context in mind, feel free to share it and I can give a more specific explanation!
