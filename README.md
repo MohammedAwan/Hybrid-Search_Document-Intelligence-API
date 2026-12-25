@@ -30,8 +30,8 @@ Employee asks about daytime vs. nighttime overtime compensation; the assistant r
 
 <!-- Tip: On GitHub, drag & drop "assets/Screen Recording 1.mp4" directly into the README editor to embed a playable video player -->
 ![Overtime Calculation Demo]
-https://github.com/MohammedAwan/Hybrid-Search_Document-Intelligence-API/commit/9f032e38a8eaccff66e3d7f112c3b0a29cbde39d#diff-9a762e9647e87bed79e346126773ba7e79d0557865727539f8872b11d3b0b3e7
-
+(
+https://github.com/MohammedAwan/Hybrid-Search_Document-Intelligence-API/commit/9f032e38a8eaccff66e3d7f112c3b0a29cbde39d#diff-9a762e9647e87bed79e346126773ba7e79d0557865727539f8872b11d3b0b3e7)
 ---
 
 ### 2. End-of-Service Gratuity Calculation
