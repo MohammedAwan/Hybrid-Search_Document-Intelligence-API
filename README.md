@@ -57,7 +57,7 @@ Full traceability showing the exact incoming question, timestamp, API call statu
 ---
 
 ### 5. Additional View
-`[Update caption to match Snip 4.jpg]`
+
 
 ![Additional Screenshot](assets/Snip%204.jpg)
 
