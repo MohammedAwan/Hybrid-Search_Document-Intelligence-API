@@ -1,0 +1,37 @@
+2026-12-25 00:33:11,252 | INFO | hr_assistant.pipeline | Building HR assistant...
+2026-12-25 00:33:11,252 | INFO | hr_assistant.pipeline | Vector store already exists on disk, reusing it
+2026-12-25 00:33:11,252 | INFO | hr_assistant.vector_store | Loading FAISS index from 'data\faiss_index'
+2026-12-25 00:33:11,252 | INFO | hr_assistant.embeddings | Loading the embeddings model  jina-embeddings-v2-base-en
+2026-12-25 00:33:11,267 | INFO | faiss.loader | Loading faiss with AVX2 support.
+2026-12-25 00:33:11,267 | INFO | faiss.loader | Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-12-25 00:33:11,267 | INFO | faiss.loader | Loading faiss.
+2026-12-25 00:33:11,375 | INFO | faiss.loader | Successfully loaded faiss.
+2026-12-25 00:33:11,396 | INFO | hr_assistant.vector_store | Creating retriever with top_k=3
+2026-12-25 00:33:11,402 | INFO | hr_assistant.llm | Loading the LLM 'openai/gpt-oss-20b'
+2026-12-25 00:33:12,778 | INFO | hr_assistant.agent | Creating HR agent using 1 tools
+2026-12-25 00:33:12,798 | INFO | hr_assistant.agent | HR agent Created
+2026-12-25 00:33:12,799 | INFO | hr_assistant.pipeline | HR assistant is ready to take questions
+2026-12-25 00:34:00,279 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-25 00:34:00,287 | INFO | hr_assistant.pipeline | User question: I have a gross salary of 1000 AED. how much would I get per hour for over time
+2026-12-25 00:34:02,088 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 00:34:02,576 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 00:34:02,613 | INFO | hr_assistant.tools | search_hr_policy invoked with the query: Overtime pay calculation for gross salary 1000 AED
+2026-12-25 00:34:03,830 | INFO | hr_assistant.tools | search_hr_policy retrieved 3 matching chunks
+2026-12-25 00:34:04,648 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 00:34:05,159 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 00:34:05,169 | INFO | hr_assistant.pipeline | Final answer: **Overtime Pay Calculation (Based on a Gross Monthly Salary of 1,000 AED)**  
+
+| Component | Calculation | Result |
+|-----------|-------------|--------|
+| **Basic Salary** | 60 % of Gross | 600 AED |
+| **Hourly Basic Rate** | Basic Salary ÷ 240 (30 days × 8 hrs) | **2.50 AED/hr** |
+| **Regular Overtime (Daytime)** | Hourly Basic Rate × 1.25 | **3.125 AED/hr** |
+| **Night Overtime (10 PM – 4 AM)** | Hourly Basic Rate × 1.50 | **3.75 AED/hr** |
+
+**Answer**
+
+- **Regular daytime overtime:** **3.13 AED per hour** (rounded to two decimal places).  
+- **Nighttime overtime:** **3.75 AED per hour**.
+
+These rates are calculated on the *basic* salary component, not the gross salary. If you work overtime during the night shift, you’ll earn the higher rate of 3.75 AED per hour.

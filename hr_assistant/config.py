@@ -22,6 +22,7 @@ VECTOR_STORE_PATH = os.path.join('data','faiss_index')
 # LLMs
 LLM_MODEL_NAME = 'openai/gpt-oss-20b'
 EMBEDDING_MODEL_NAME = 'jina-embeddings-v2-base-en'
+GUARD_MODEL_NAME = 'openai/gpt-oss-safeguard-20b'
 
 # CHUNK/SPLITTING CONFIG
 CHUNK_SIZE = 500
@@ -37,6 +38,11 @@ SYSTEM_PROMPT = (
         If you do not know the exact answer, you will clearly state 'I Dont Know'.
         You will not invent any information.
         You can reply normally for other questions.
+        use good formating where ever required. display long calculations cleanly(in a tabular format if suitable)
+        Formatting rule for math and formulas:
+        - NEVER use LaTeX, MathJax, or backslash commands (such as \dfrac, \frac, \text, \times, $, or $$).
+        - Write all formulas in clean, plain text using standard arithmetic symbols (+, -, *, /, =, parentheses).
+        - Example: Write "(Monthly Basic Salary / 30) * 21" instead of "\dfrac{\text{Monthly Basic Salary}}{30} \times 21".
     """
 )
 

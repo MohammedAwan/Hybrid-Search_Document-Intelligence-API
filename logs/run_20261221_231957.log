@@ -1,0 +1,31 @@
+2026-12-21 23:19:59,528 | INFO | hr_assistant.pipeline | Building HR assistant...
+2026-12-21 23:19:59,531 | INFO | hr_assistant.pipeline | Vector store already exists on disk, reusing it
+2026-12-21 23:19:59,532 | INFO | hr_assistant.vector_store | Loading FAISS index from 'data\faiss_index'
+2026-12-21 23:19:59,533 | INFO | hr_assistant.embeddings | Loading the embeddings model  jina-embeddings-v2-base-en
+2026-12-21 23:19:59,548 | INFO | faiss.loader | Loading faiss with AVX2 support.
+2026-12-21 23:19:59,551 | INFO | faiss.loader | Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-12-21 23:19:59,555 | INFO | faiss.loader | Loading faiss.
+2026-12-21 23:19:59,682 | INFO | faiss.loader | Successfully loaded faiss.
+2026-12-21 23:19:59,710 | INFO | hr_assistant.vector_store | Creating retriever with top_k=3
+2026-12-21 23:19:59,714 | INFO | hr_assistant.llm | Loading the LLM 'openai/gpt-oss-20b'
+2026-12-21 23:20:01,012 | INFO | hr_assistant.agent | Creating HR agent using 1 tools
+2026-12-21 23:20:01,019 | INFO | hr_assistant.agent | HR agent Created
+2026-12-21 23:20:01,019 | INFO | hr_assistant.pipeline | HR assistant is ready to take questions
+2026-12-21 23:21:15,382 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-21 23:21:15,386 | INFO | hr_assistant.pipeline | User question: Hi, how are you?
+2026-12-21 23:21:16,664 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 23:21:16,694 | INFO | hr_assistant.pipeline | Final answer: I’m doing well, thank you! How can I assist you today?
+2026-12-21 23:22:24,165 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-21 23:22:24,167 | INFO | hr_assistant.pipeline | User question: what can you help me with
+2026-12-21 23:22:24,935 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 23:22:24,940 | INFO | hr_assistant.pipeline | Final answer: I can help you with a wide range of HR-related questions, such as:
+
+- Company leave policies (annual, sick, parental, etc.)  
+- Notice periods and resignation procedures  
+- Benefits and perks (health insurance, retirement plans, etc.)  
+- Payroll and compensation queries  
+- Training and development opportunities  
+- Workplace policies and compliance matters  
+
+If you have a specific question or need more details, just let me know!

@@ -1,0 +1,37 @@
+2026-12-25 12:30:32,373 | INFO | hr_assistant.pipeline | Building HR assistant...
+2026-12-25 12:30:32,383 | INFO | hr_assistant.pipeline | Vector store already exists on disk, reusing it
+2026-12-25 12:30:32,383 | INFO | hr_assistant.vector_store | Loading FAISS index from 'data\faiss_index'
+2026-12-25 12:30:32,383 | INFO | hr_assistant.embeddings | Loading the embeddings model  jina-embeddings-v2-base-en
+2026-12-25 12:30:32,417 | INFO | faiss.loader | Loading faiss with AVX2 support.
+2026-12-25 12:30:32,417 | INFO | faiss.loader | Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-12-25 12:30:32,417 | INFO | faiss.loader | Loading faiss.
+2026-12-25 12:30:33,756 | INFO | faiss.loader | Successfully loaded faiss.
+2026-12-25 12:30:34,056 | INFO | hr_assistant.vector_store | Creating retriever with top_k=3
+2026-12-25 12:30:34,056 | INFO | hr_assistant.llm | Loading the LLM 'openai/gpt-oss-20b'
+2026-12-25 12:30:34,983 | INFO | hr_assistant.agent | Creating HR agent using 1 tools
+2026-12-25 12:30:35,000 | INFO | hr_assistant.agent | HR agent Created
+2026-12-25 12:30:35,000 | INFO | hr_assistant.pipeline | HR assistant is ready to take questions
+2026-12-25 12:31:06,581 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-25 12:31:06,589 | INFO | hr_assistant.pipeline | User question: If an employee resigns after 5 years and 4 months with a basic salary of AED 12,000, walk through the end-of-service gratuity calculation using our policy.
+2026-12-25 12:31:07,687 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 12:31:09,389 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 12:31:09,422 | INFO | hr_assistant.tools | search_hr_policy invoked with the query: end-of-service gratuity calculation for 5 years and 4 months, basic salary AED 12,000
+2026-12-25 12:31:16,770 | INFO | hr_assistant.tools | search_hr_policy retrieved 3 matching chunks
+2026-12-25 12:31:18,441 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 12:31:19,014 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 12:31:19,030 | INFO | hr_assistant.pipeline | Final answer: **End‑of‑Service Gratuity (EOSG) Calculation – 5 years 4 months, Basic Salary AED 12,000**
+
+| Step | Description | Formula | Result |
+|------|-------------|---------|--------|
+| 1 | **Daily basic salary** | \( \dfrac{\text{Monthly Basic Salary}}{30} \) | \( \dfrac{12{,}000}{30}=400 \) AED/day |
+| 2 | **Gratuity for the first 5 full years** | \( \text{Daily Basic} \times 21 \times 5 \) | \(400 \times 21 \times 5 = 42{,}000\) AED |
+| 3 | **Pro‑rata for the 4‑month partial year** | \( \text{Daily Basic} \times 21 \times \dfrac{4}{12} \) | \(400 \times 21 \times 0.3333 \approx 2{,}800\) AED |
+| 4 | **Total EOSG** | Sum of steps 2 + 3 | \(42{,}000 + 2{,}800 = 44{,}800\) AED |
+
+**Result:** The employee is entitled to **AED 44,800** as end‑of‑service gratuity.
+
+> **Note**  
+> • The calculation uses only the last drawn **basic salary** (AED 12,000).  
+> • Housing and transport allowances are not included.  
+> • Unpaid leave days are excluded from the service duration, so the 5 years 4 months is treated as 5 years + 4 months of continuous service.

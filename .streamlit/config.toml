@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#2563EB"           # Corporate blue accent
+backgroundColor = "#c3ece8"        # Clean white background
+secondaryBackgroundColor = "#F1F5F9" # Soft cool gray (sidebar & chat cards)
+textColor = "#0F172A"              # Dark slate text
+font = "sans serif"

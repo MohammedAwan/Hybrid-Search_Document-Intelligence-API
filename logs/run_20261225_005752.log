@@ -1,0 +1,100 @@
+2026-12-25 00:57:54,440 | INFO | hr_assistant.pipeline | Building HR assistant...
+2026-12-25 00:57:54,440 | INFO | hr_assistant.pipeline | Vector store already exists on disk, reusing it
+2026-12-25 00:57:54,440 | INFO | hr_assistant.vector_store | Loading FAISS index from 'data\faiss_index'
+2026-12-25 00:57:54,440 | INFO | hr_assistant.embeddings | Loading the embeddings model  jina-embeddings-v2-base-en
+2026-12-25 00:57:54,456 | INFO | faiss.loader | Loading faiss with AVX2 support.
+2026-12-25 00:57:54,456 | INFO | faiss.loader | Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-12-25 00:57:54,456 | INFO | faiss.loader | Loading faiss.
+2026-12-25 00:57:54,563 | INFO | faiss.loader | Successfully loaded faiss.
+2026-12-25 00:57:54,579 | INFO | hr_assistant.vector_store | Creating retriever with top_k=3
+2026-12-25 00:57:54,596 | INFO | hr_assistant.llm | Loading the LLM 'openai/gpt-oss-20b'
+2026-12-25 00:57:55,477 | INFO | hr_assistant.agent | Creating HR agent using 1 tools
+2026-12-25 00:57:55,477 | INFO | hr_assistant.agent | HR agent Created
+2026-12-25 00:57:55,477 | INFO | hr_assistant.pipeline | HR assistant is ready to take questions
+2026-12-25 01:00:01,605 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-25 01:00:01,622 | INFO | hr_assistant.pipeline | User question: I have a salary of AED 10000. how much would I get per hour for overtime?
+2026-12-25 01:00:02,616 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 01:00:03,361 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 01:00:03,389 | INFO | hr_assistant.tools | search_hr_policy invoked with the query: What is the overtime hourly rate for a salary of AED 10000?
+2026-12-25 01:00:05,015 | INFO | hr_assistant.tools | search_hr_policy retrieved 3 matching chunks
+2026-12-25 01:00:05,898 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 01:00:06,348 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 01:00:06,354 | INFO | hr_assistant.pipeline | Final answer: **Overtime Pay Calculation (based on a monthly basic salary of AED 10,000)**  
+
+| Type of Overtime | Hourly Basic Rate | Overtime Multiplier | Overtime Rate per Hour |
+|------------------|-------------------|---------------------|------------------------|
+| Regular (Daytime) | AED 10,000 ÷ 240 = **AED 41.67** | 1.25 | **AED 52.08** |
+| Night (10 PM – 4 AM) | AED 41.67 | 1.50 | **AED 62.50** |
+
+**Explanation**
+
+1. **Hourly Basic Rate**  
+   \[
+   \text{Hourly Basic Rate} = \frac{\text{Monthly Basic Salary}}{240}
+   \]
+   (240 = 30 days × 8 hours/day)
+
+2. **Regular Overtime**  
+   \[
+   \text{Overtime Pay} = \text{Hourly Basic Rate} \times 1.25
+   \]
+
+3. **Night Overtime**  
+   \[
+   \text{Overtime Pay} = \text{Hourly Basic Rate} \times 1.50
+   \]
+
+So, for a basic salary of AED 10,000, you would earn approximately **AED 52.08 per hour** for regular daytime overtime and **AED 62.50 per hour** for night overtime.
+2026-12-25 01:01:24,044 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-25 01:01:24,047 | INFO | hr_assistant.pipeline | User question: I have a salary of 10000AED. what is my overtime compensation
+2026-12-25 01:01:24,488 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 01:01:25,209 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 01:01:25,227 | INFO | hr_assistant.tools | search_hr_policy invoked with the query: I have a salary of 10000AED. what is my overtime compensation
+2026-12-25 01:01:25,874 | INFO | hr_assistant.tools | search_hr_policy retrieved 3 matching chunks
+2026-12-25 01:01:27,196 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 01:01:28,071 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 01:01:28,077 | INFO | hr_assistant.pipeline | Final answer: **Overtime Pay Calculation (based on a gross monthly salary of AED 10 000)**  
+
+| Step | Calculation | Result |
+|------|-------------|--------|
+| 1. **Basic Salary** (60 % of gross) | 0.60 × 10 000 AED | **AED 6 000** |
+| 2. **Hourly Basic Rate** (standard 30‑day month divisor) | 6 000 AED ÷ 240 hours | **AED 25.00 per hour** |
+| 3. **Overtime Pay** |  |  |
+| – Daytime (4 : 00 AM – 10 : 00 PM) | 25 AED × 1.25 | **AED 31.25 per hour** |
+| – Nighttime (10 : 00 PM – 4 : 00 AM) | 25 AED × 1.50 | **AED 37.50 per hour** |
+
+**Key Points**
+
+- **Pre‑approval**: Overtime must be approved by your Department Head before you work extra hours.  
+- **Maximum**: Overtime cannot exceed **2 hours per day**.  
+- **Calculation basis**: Only the **Basic Salary** is used; housing and transport allowances are not included.  
+
+**Example**  
+If you work **1.5 hours of daytime overtime**:  
+1.5 h × 31.25 AED = **AED 46.88**.  
+
+If you work **2 hours of nighttime overtime**:  
+2 h × 37.50 AED = **AED 75.00**.  
+
+Feel free to let me know the exact number of overtime hours and whether they are daytime or nighttime, and I can give you the precise amount.
+2026-12-25 01:01:45,752 | INFO | __main__ | ==== Streamlit Run: New Question Recieved ====
+2026-12-25 01:01:45,757 | INFO | hr_assistant.pipeline | User question: for night time
+2026-12-25 01:01:46,346 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 01:01:47,116 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 01:01:47,126 | INFO | hr_assistant.tools | search_hr_policy invoked with the query: night time
+2026-12-25 01:01:47,637 | INFO | hr_assistant.tools | search_hr_policy retrieved 3 matching chunks
+2026-12-25 01:01:48,195 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 01:01:48,306 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-25 01:01:48,307 | INFO | groq._base_client | Retrying request to /openai/v1/chat/completions in 20.000000 seconds
+2026-12-25 01:02:08,552 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 01:02:08,557 | INFO | hr_assistant.pipeline | Final answer: **Night‑time Overtime (10:00 PM – 4:00 AM)**  
+
+| Item | Detail |
+|------|--------|
+| **Time window** | 10:00 PM to 4:00 AM |
+| **Pay multiplier** | 1.50 × Hourly Basic Rate |
+| **Hourly Basic Rate** | Monthly Basic Salary ÷ 240 (30‑day month divisor) |
+| **Formula** | **Overtime Pay** = *Overtime Hours* × *Hourly Basic Rate* × **1.50** |
+
+So, for any overtime worked during the night shift, multiply the number of overtime hours by the hourly basic rate and then by 1.5 to calculate the pay.

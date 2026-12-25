@@ -17,6 +17,7 @@ from hr_assistant.vector_store import (
     vector_store_exists,
 )
 from hr_assistant.logger import get_logger
+from hr_assistant.guardrails import input_safety, output_safety
 
 logger = get_logger(__name__)
 
@@ -57,7 +58,22 @@ def ask(agent, question: str) -> str:
     """Ask the agent a question and 
     return its final answer as plain text."""
     logger.info("User question: %s", question)
+    
+    # Input Guard
+    is_input_safe, reason = input_safety(question)
+    
+    if not is_input_safe:
+        return "I can not help you with this question. Feel free to ask anything about company's HR policy documents"
+    
     response = agent.invoke({"messages": [{"role": "user", "content": question}]})
     answer = response["messages"][-1].content
+    
+    # Output Guard
+    
+    is_output_safe, reason = output_safety(answer)
+    
+    if not is_output_safe:
+            return "I can not help you with this question. Feel free to ask anything about company's HR policy documents"
+        
     logger.info("Final answer: %s", answer)
     return answer

@@ -1,0 +1,14 @@
+2026-12-25 00:54:28,111 | INFO | hr_assistant.pipeline | Building HR assistant...
+2026-12-25 00:54:28,111 | INFO | hr_assistant.pipeline | Vector store already exists on disk, reusing it
+2026-12-25 00:54:28,111 | INFO | hr_assistant.vector_store | Loading FAISS index from 'data\faiss_index'
+2026-12-25 00:54:28,111 | INFO | hr_assistant.embeddings | Loading the embeddings model  jina-embeddings-v2-base-en
+2026-12-25 00:54:28,125 | INFO | faiss.loader | Loading faiss with AVX2 support.
+2026-12-25 00:54:28,125 | INFO | faiss.loader | Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-12-25 00:54:28,125 | INFO | faiss.loader | Loading faiss.
+2026-12-25 00:54:28,251 | INFO | faiss.loader | Successfully loaded faiss.
+2026-12-25 00:54:28,271 | INFO | hr_assistant.vector_store | Creating retriever with top_k=3
+2026-12-25 00:54:28,271 | INFO | hr_assistant.llm | Loading the LLM 'openai/gpt-oss-20b'
+2026-12-25 00:54:29,173 | INFO | hr_assistant.agent | Creating HR agent using 1 tools
+2026-12-25 00:54:29,187 | INFO | hr_assistant.agent | HR agent Created
+2026-12-25 00:54:29,187 | INFO | hr_assistant.pipeline | HR assistant is ready to take questions
